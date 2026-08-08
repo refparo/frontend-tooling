@@ -1,0 +1,13 @@
+.DS_Store
+
+.vscode/
+.zed/
+
+node_modules/
+
+dist/
+*.tgz
+
+pi-session-*
+
+*.log

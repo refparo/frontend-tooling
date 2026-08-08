@@ -1,0 +1,9 @@
+{
+  "extends": "@refparo/tooling/tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.cache/tsbuildinfo/check.tsbuildinfo",
+    "lib": ["ESNext"],
+    "types": ["node"]
+  },
+  "include": ["*.config.ts"]
+}
