@@ -8,7 +8,7 @@
   ],
   "license": "MIT",
   "bin": {
-    "tooling": "./main.js"
+    "tooling": "main.js"
   },
   "files": [
     "configs/tsconfig.base.json",
