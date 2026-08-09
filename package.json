@@ -1,6 +1,6 @@
 {
   "name": "@refparo/tooling",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared frontend tooling for Paro's personal projects",
   "keywords": [
     "scaffold",
