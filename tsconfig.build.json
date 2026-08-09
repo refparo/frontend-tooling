@@ -10,5 +10,5 @@
     "rootDir": ".",
     "outDir": "dist"
   },
-  "include": ["configs/*.ts"]
+  "include": ["configs/*.ts", "src/*.ts"]
 }

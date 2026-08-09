@@ -7,9 +7,13 @@
     "tooling"
   ],
   "license": "MIT",
+  "bin": {
+    "tooling": "./main.js"
+  },
   "files": [
     "configs/tsconfig.base.json",
     "dist",
+    "main.js",
     "oxfmt.config.ts",
     "oxlint.config.ts"
   ],
