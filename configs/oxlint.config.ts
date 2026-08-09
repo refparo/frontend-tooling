@@ -50,13 +50,7 @@ export default defineConfig({
     "radix": "off",
     "require-unicode-regexp": "off",
     "sort-vars": "off",
-    "import/extensions": [
-      "error",
-      {
-        checkTypeImports: true,
-        ignorePackages: true,
-      },
-    ],
+    "import/extensions": ["error", "ignorePackages", { checkTypeImports: true }],
     "import/max-dependencies": "off",
     "import/no-unassigned-import": "off",
     "promise/always-return": "off",
