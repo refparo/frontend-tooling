@@ -1,16 +1,24 @@
 import { defineConfig } from "oxlint";
 
-// Shared oxlint rules, pulled into projects via `extends`. Deliberately
-// rules-only: oxlint only honors rule/category settings in an extended config,
-// so everything else lives in each project's root `oxlint.config.ts`:
-//
-// - `options.typeAware` / `options.typeCheck` — oxlint only read them from the
-//   root config, so projects must opt in explicitly.
-// - `ignorePatterns` — oxlint already honors `.gitignore`d files, and any extra
-//   ignore patterns should be project-specific.
-//
-// Consumers import the compiled `.js` (`@refparo/tooling/oxlint.config.js`):
-// Node won't type-strip files under `node_modules`.
+/**
+ * Shared oxlint rules.
+ *
+ * Pull this config into your own `oxlint.config.ts` via `extends`.
+ *
+ * Note that `options.typeAware` and `options.typeCheck` are not included in
+ * this shared config, because oxlint only reads them from the root config. Set
+ * them in your root config to enable type-aware rules and type checking.
+ *
+ * ```ts
+ * import base from "@refparo/tooling/oxlint.config.js";
+ * import { defineConfig } from "oxlint";
+ *
+ * export default defineConfig({
+ *   extends: [base],
+ *   options: { typeAware: true, typeCheck: true },
+ * });
+ * ```
+ */
 export default defineConfig({
   plugins: [
     "import",

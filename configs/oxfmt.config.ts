@@ -1,9 +1,18 @@
 import { defineConfig } from "oxfmt";
 
-// Shared oxfmt options. oxfmt has no `extends`, so consumers spread them:
-// `export default defineConfig({ ...base })`.
-// Import the compiled `.js` (`@refparo/tooling/oxfmt.config.js`): Node won't
-// type-strip files under `node_modules`.
+/**
+ * Shared oxfmt formatting options.
+ *
+ * Oxfmt has no `extends` support, so pull this config into your own
+ * `oxfmt.config.ts` by spreading it:
+ *
+ * ```ts
+ * import base from "@refparo/tooling/oxfmt.config.js";
+ * import { defineConfig } from "oxfmt";
+ *
+ * export default defineConfig({ ...base });
+ * ```
+ */
 export default defineConfig({
   jsdoc: true,
   printWidth: 80,
