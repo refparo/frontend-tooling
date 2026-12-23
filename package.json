@@ -40,19 +40,19 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "devDependencies": {
-    "@types/node": "^26.2.0",
-    "knip": "^6.32.0",
-    "npm-run-all2": "^9.0.3",
-    "oxfmt": "^0.62.0",
-    "oxlint": "^1.77.0",
-    "oxlint-tsgolint": "^7.0.2001",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "knip": "^6.57.0",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
-    "oxfmt": "^0.62.0",
-    "oxlint": "^1.77",
-    "oxlint-tsgolint": "^7.0",
-    "typescript": "^7.0"
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99",
+    "oxlint-tsgolint": "^7.1",
+    "typescript": "^7.1"
   },
   "peerDependenciesMeta": {
     "oxfmt": {
